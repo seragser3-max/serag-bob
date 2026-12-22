@@ -279,7 +279,7 @@
       '<a class="btn btn--red btn--block" href="' + esc(wa(MISSING_MSG)) + '" rel="noopener">' + ic('wa') + 'ابعتلي على واتساب</a>' +
       '</div>';
 
-    html += '<p class="strip-note">الأسعار والمنتجات المتاحة من صفحة المتجر — مفيش دفع في التطبيق، وكل طلب بيتأكد على واتساب.</p>';
+    html += '<p class="strip-note">' + catalog.count + ' منتج في المتجر · الأسعار والمنتجات من صفحة المتجر — مفيش دفع في التطبيق، وكل طلب بيتأكد على واتساب.</p>';
 
     return html;
   }
