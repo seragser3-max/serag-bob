@@ -839,6 +839,78 @@
    "name": "ملابس رجالي",
    "items": [
     {
+     "id": "hoodie-zip-4c",
+     "name": "هودي بسحاب",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "نبيتي أو أخضر أو تركواز أو كحلي",
+     "img": "images/m-hoodie-zip-4c.jpg"
+    },
+    {
+     "id": "hoodie-print-notlot",
+     "name": "هودي بطبع",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "رمادي أو أخضر أو نبيتي أو أسود",
+     "img": "images/m-hoodie-print-notlot.jpg"
+    },
+    {
+     "id": "hoodie-print-gwagon",
+     "name": "هودي بطبع",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "بنفسجي أو رمادي أو نبيتي أو أسود",
+     "img": "images/m-hoodie-print-gwagon.jpg"
+    },
+    {
+     "id": "hoodie-print-graffiti",
+     "name": "هودي بطبع جرافيك",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "نبيتي أو أبيض أو تركواز أو أسود",
+     "img": "images/m-hoodie-print-graffiti.jpg"
+    },
+    {
+     "id": "tee-team-long",
+     "name": "تيشيرت رياضي TEAM كم طويل",
+     "price": "250 جنيه",
+     "was": "350",
+     "meta": "مقاس L · XL · 2XL — كود 3651251",
+     "img": "images/m-tee-team-long.jpg"
+    },
+    {
+     "id": "tee-nike-long-black",
+     "name": "تيشيرت نايك كم طويل",
+     "price": "350 جنيه",
+     "was": "400",
+     "meta": "مقاس 3XL · 4XL · 5XL — كود 3752202",
+     "img": "images/m-tee-nike-long-black.jpg"
+    },
+    {
+     "id": "tee-adidas-long-3c",
+     "name": "تيشيرت أديداس كم طويل",
+     "price": "350 جنيه",
+     "was": "400",
+     "meta": "أسود أو أبيض أو أزرق — مقاس 3XL · 4XL · 5XL — كود 3752401",
+     "img": "images/m-tee-adidas-long-3c.jpg"
+    },
+    {
+     "id": "tee-nike-long-justdoit",
+     "name": "تيشيرت نايك كم طويل",
+     "price": "350 جنيه",
+     "was": "400",
+     "meta": "أسود أو أخضر أو بيج أو كحلي — مقاس 3XL · 4XL · 5XL — كود 3752402",
+     "img": "images/m-tee-nike-long-justdoit.jpg"
+    },
+    {
+     "id": "tracksuit-nike-halfzip",
+     "name": "طقم نايك نص زيب",
+     "price": "750 جنيه",
+     "was": "900",
+     "meta": "أسود×أحمر · كحلي×أزرق · رمادي — مقاس L · XL · 2XL — كود 2611752",
+     "img": "images/m-tracksuit-nike-halfzip.jpg"
+    },
+    {
      "id": "pants-nike-sport",
      "name": "بنطلون رياضي نايك",
      "price": "300 جنيه",
@@ -1139,6 +1211,14 @@
      "was": "700",
      "meta": "مقاس 10-12-14-16 — كود 3614013",
      "img": "images/k-tracksuit-adidas.jpg"
+    },
+    {
+     "id": "kids-pants-adidas-sport",
+     "name": "بنطلون رياضي أديداس",
+     "price": "400 جنيه",
+     "was": "500",
+     "meta": "أسود أو كحلي أو رمادي — مقاس 10-12-14-16 — كود 1624101",
+     "img": "images/k-pants-adidas-sport.jpg"
     }
    ]
   },
@@ -1213,6 +1293,6 @@
    ]
   }
  ],
- "count": 147,
- "generatedAt": "2026-12-22T19:36:36.621Z"
+ "count": 157,
+ "generatedAt": "2026-12-22T19:58:22.959Z"
 }
