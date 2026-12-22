@@ -43,7 +43,7 @@
 
   function card(p) {
     var shot = p.img
-      ? '<div class="card-shot"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async"></div>'
+      ? '<div class="card-shot"><img data-src="' + esc(p.img) + '" alt="' + esc(p.name) + '" decoding="async" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"></div>'
       : '<div class="card-shot card-shot--empty">صورة قريبًا</div>';
 
     var price = p.price
@@ -63,6 +63,29 @@
     return '<div class="promo"><h3>عرض جهاز العروسة</h3>' +
       '<p>13 جهاز أساسي: تلاجة، غسالة، بوتاجاز، ديب فريزر، شاشتين، مكنسة، سخان، خلاط، كبة، مروحة، شفاط، مكواة. السعر والتوفر بيتأكدوا على واتساب قبل أي حجز.</p>' +
       '<a href="' + esc(wa('السلام عليكم، عايز أعرف تفاصيل عرض جهاز العروسة (13 جهاز)')) + '" rel="noopener">' + WA_SVG + 'اطلب عرض السعر</a></div>';
+  }
+
+  // Deterministic lazy loading: fetch each photo when it gets close to the viewport.
+  var io = null;
+  function loadImages() {
+    var imgs = [].slice.call(document.querySelectorAll('img[data-src]'));
+    if (!imgs.length) return;
+    if (!('IntersectionObserver' in window)) {
+      imgs.forEach(function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); });
+      return;
+    }
+    if (!io) {
+      io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          var i = e.target;
+          i.src = i.getAttribute('data-src');
+          i.removeAttribute('data-src');
+          io.unobserve(i);
+        });
+      }, { rootMargin: '700px 0px' });
+    }
+    imgs.forEach(function (i) { io.observe(i); });
   }
 
   function sectionTitle(name, count) {
@@ -91,6 +114,7 @@
         : '<div class="empty"><p>مفيش حاجة بالاسم ده في المتجر.</p>' +
           '<a href="' + esc(wa(MISSING_MSG)) + '" rel="noopener">ابعتلي على واتساب</a></div>';
       els.grid.innerHTML = html;
+      loadImages();
       return;
     }
 
@@ -110,6 +134,7 @@
     }
 
     els.grid.innerHTML = html;
+    loadImages();
   }
 
   function renderChips() {
