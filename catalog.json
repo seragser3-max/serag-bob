@@ -475,6 +475,206 @@
      "img": "images/k-1000443412.jpg"
     },
     {
+     "id": "clay-cups",
+     "name": "أكواب فخار — 4 مقاسات",
+     "price": null,
+     "was": null,
+     "meta": "كوب صغير 7.5×8 سم · وسط 7.5×8 سم · كبير 7.5×9 سم · كبير 8.5×9.5 سم",
+     "img": "images/k-clay-cup.jpg"
+    },
+    {
+     "id": "clay-bram",
+     "name": "برام فخار بالغطاء — قطر 17.5 و20 سم",
+     "price": null,
+     "was": null,
+     "meta": "برام صغير قطر 17.5 سم وارتفاع 8 سم · وسط قطر 20 سم وارتفاع 8.5 سم",
+     "img": "images/k-clay-bram.jpg"
+    },
+    {
+     "id": "clay-tray-24",
+     "name": "صينية فخار وسط بالغطاء 24 سم",
+     "price": null,
+     "was": null,
+     "meta": "قطر 24 سم وارتفاع 7 سم",
+     "img": "images/k-clay-tray24.jpg"
+    },
+    {
+     "id": "clay-kanafa",
+     "name": "صينية كنافة فخار 24.5 سم",
+     "price": null,
+     "was": null,
+     "meta": "قطر 24.5 سم وارتفاع 4.5 سم",
+     "img": "images/k-clay-kanafa.jpg"
+    },
+    {
+     "id": "melamine-service-3",
+     "name": "طقم سرفيس ميلامين 3 قطع",
+     "price": null,
+     "was": null,
+     "meta": "أحمر وأسود أو أصفر وأسود",
+     "img": "images/k-melamine-service.jpg"
+    },
+    {
+     "id": "granite-pots-3",
+     "name": "طقم حلل جرانيت 3 قطع أزرق",
+     "price": null,
+     "was": null,
+     "meta": "مقاسات 22.5 و19 و10 سم — جرانيت سهل التنظيف",
+     "img": "images/k-granite-pots3.jpg"
+    },
+    {
+     "id": "clay-tegal-3",
+     "name": "طقم تقال فخار 3 مقاسات",
+     "price": null,
+     "was": null,
+     "meta": "قطر 18.5 و22 و25.5 سم",
+     "img": "images/k-clay-tegal.jpg"
+    },
+    {
+     "id": "clay-painted-pots",
+     "name": "طقم حلل فخار مرسوم بالغطاء",
+     "price": null,
+     "was": null,
+     "meta": "قطر 22.5 سم وارتفاع 10 سم — غطاء مزخرف",
+     "img": "images/k-clay-painted-pots.jpg"
+    },
+    {
+     "id": "clay-karkota",
+     "name": "حلة كركوتة فخار 21 سم",
+     "price": null,
+     "was": null,
+     "meta": "قطر 21 سم",
+     "img": "images/k-clay-karkota.jpg"
+    },
+    {
+     "id": "clay-meat-pot",
+     "name": "قدر لحمة فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 12 سم وارتفاع 18 سم",
+     "img": "images/k-clay-meat-pot.jpg"
+    },
+    {
+     "id": "granite-pans-3",
+     "name": "طقم مقلاية جرانيت 3 قطع أخضر",
+     "price": null,
+     "was": null,
+     "meta": "مقاسات 16 و20 و24 سم",
+     "img": "images/k-granite-pans3.jpg"
+    },
+    {
+     "id": "granite-soup-bowl",
+     "name": "بولة شوربة جرانيت",
+     "price": null,
+     "was": null,
+     "meta": "قطر 11 سم وارتفاع 5.5 سم",
+     "img": "images/k-granite-soup-bowl.jpg"
+    },
+    {
+     "id": "clay-flower-vase",
+     "name": "فازة ورد فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 6 سم وارتفاع 12 سم",
+     "img": "images/k-clay-flower-vase.jpg"
+    },
+    {
+     "id": "clay-ribbed-bowl",
+     "name": "بولة مضلعة فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 12 سم وارتفاع 6 سم",
+     "img": "images/k-clay-ribbed-bowl.jpg"
+    },
+    {
+     "id": "clay-ashtray",
+     "name": "طفاية ريفي فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 13 سم وارتفاع 6.5 سم",
+     "img": "images/k-clay-ashtray.jpg"
+    },
+    {
+     "id": "clay-honey-ashtray",
+     "name": "طفاية عسلي فخار قطعتين",
+     "price": null,
+     "was": null,
+     "meta": "قطر 13 سم وارتفاع 6.5 سم",
+     "img": "images/k-clay-honey-ashtray.jpg"
+    },
+    {
+     "id": "clay-honey-handbowl",
+     "name": "بولة فخار عسلي بأيدي",
+     "price": null,
+     "was": null,
+     "meta": "قطر 11 سم وارتفاع 4 سم",
+     "img": "images/k-clay-honey-handbowl.jpg"
+    },
+    {
+     "id": "clay-qolal-3",
+     "name": "طقم قلل فخار مرسوم 3 قطع",
+     "price": null,
+     "was": null,
+     "meta": "لمسة تراثية — 3 مقاسات",
+     "img": "images/k-clay-qolal3.jpg"
+    },
+    {
+     "id": "clay-cooler-13",
+     "name": "كولمان فخار 13 لتر بمحبس",
+     "price": null,
+     "was": null,
+     "meta": "زير مياه فخار بمحبس",
+     "img": "images/k-clay-cooler13.jpg"
+    },
+    {
+     "id": "clay-lasagna-16",
+     "name": "لازانيا فخار 16 سم",
+     "price": null,
+     "was": null,
+     "meta": "قطر 16 سم وارتفاع 5 سم",
+     "img": "images/k-clay-lasagna16.jpg"
+    },
+    {
+     "id": "clay-tray-big",
+     "name": "صينية فخار كبيرة",
+     "price": null,
+     "was": null,
+     "meta": "قطر 27.5 سم وارتفاع 7.5 سم",
+     "img": "images/k-clay-tray-big.jpg"
+    },
+    {
+     "id": "clay-bram-big",
+     "name": "برام فخار كبير ونص",
+     "price": null,
+     "was": null,
+     "meta": "قطر 25 سم وارتفاع 10 سم",
+     "img": "images/k-clay-bram-big.jpg"
+    },
+    {
+     "id": "clay-bram-mid",
+     "name": "برام فخار واسط",
+     "price": null,
+     "was": null,
+     "meta": "قطر 22 سم وارتفاع 9.5 سم",
+     "img": "images/k-clay-bram-mid.jpg"
+    },
+    {
+     "id": "clay-tray-small",
+     "name": "صينية فخار صغيرة",
+     "price": null,
+     "was": null,
+     "meta": "قطر 19.5 سم وارتفاع 5.5 سم",
+     "img": "images/k-clay-tray-small.jpg"
+    },
+    {
+     "id": "clay-bram-abuali",
+     "name": "برام فخار ابو علي",
+     "price": null,
+     "was": null,
+     "meta": "قطر 13.5 سم وارتفاع 6 سم",
+     "img": "images/k-clay-bram-abuali.jpg"
+    },
+    {
      "id": "clay-tray-29",
      "name": "صينية فخار كبيرة 29 سم",
      "price": null,
@@ -775,7 +975,6 @@
    ]
   }
  ],
- "total": 93,
- "generatedAt": "2026-12-22T18:23:06.404Z",
- "count": 93
+ "count": 118,
+ "generatedAt": "2026-12-22T19:25:25.063Z"
 }

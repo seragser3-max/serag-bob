@@ -13,7 +13,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
-import { execFileSync } from 'node:child_process';
 
 const srcRoot = process.argv[2] || '/downloads/serag-bob-src';
 const appRoot = path.resolve(new URL('..', import.meta.url).pathname);
@@ -24,6 +23,7 @@ if (!fs.existsSync(appTsx)) {
   process.exit(1);
 }
 
+// Store sections in the order the app shows them: [id, label, source arrays]
 const SECTIONS = [
   ['appliances', 'أجهزة كهربائية', ['applianceProducts']],
   ['home', 'أدوات منزلية', ['thermosProducts', 'kitchenProducts']],
@@ -32,19 +32,32 @@ const SECTIONS = [
   ['furniture', 'أثاث منزلي', ['furnitureProducts']],
 ];
 
-// 1. Strip the React parts so the data arrays can run in plain Node.
-let src = fs.readFileSync(appTsx, 'utf8');
-src = src.slice(0, src.indexOf('const productMessage'));
-src = src.replace(/import\s+(\w+)\s+from\s+'(\.\/photos\/[^']+)';/g, "const $1 = '$2';");
-src = src.replace(/import \{[^}]*\} from '@instinct\/files';/gs, '');
-src = src.replace(/import React from 'react';/g, '');
-src = src.replace(/meta:\s*<>([^<]*(?:<(?:bdi|\/bdi)>[^<]*)*)<\/>/g,
-  (_m, inner) => "meta: '" + inner.replace(/<\/?bdi>/g, '') + "'");
+const raw = fs.readFileSync(appTsx, 'utf8');
 
+// 1. photo imports become plain path constants
+let src = '';
+for (const m of raw.matchAll(/import\s+(\w+)\s+from\s+'(\.\/photos\/[^']+)';/g)) {
+  src += "const " + m[1] + " = '" + m[2] + "';\n";
+}
+
+// 2. lift each product array out of the JSX file, wherever it sits
 const names = SECTIONS.flatMap(([, , arrays]) => arrays);
+for (const name of names) {
+  const start = raw.indexOf('const ' + name + ': Product[] = [');
+  if (start === -1) throw new Error('array not found: ' + name);
+  const bodyStart = raw.indexOf('[', start);
+  const end = raw.indexOf('\n];', bodyStart);
+  if (end === -1) throw new Error('array not closed: ' + name);
+  let body = raw.slice(bodyStart, end + 3);
+  // JSX in a meta field becomes a plain string
+  body = body.replace(/meta:\s*<>([^<]*(?:<(?:bdi|\/bdi)>[^<]*)*)<\/>/g,
+    (_m, inner) => "meta: '" + inner.replace(/<\/?bdi>/g, '') + "'");
+  src += 'const ' + name + ' = ' + body + ';\n';
+}
 src += '\nexport { ' + names.join(', ') + ' };\n';
 
-const tmp = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'sb-sync-')), 'data.ts');
+const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sb-sync-'));
+const tmp = path.join(tmpDir, 'data.ts');
 fs.writeFileSync(tmp, src, 'utf8');
 
 const mod = await import('file://' + tmp);
@@ -87,7 +100,7 @@ const swPath = path.join(appRoot, 'sw.js');
 const sw = fs.readFileSync(swPath, 'utf8');
 const next = sw.replace(/var VERSION = '([^']+)';/, (_m, v) => {
   const n = parseInt(String(v).replace(/\D/g, ''), 10) + 1;
-  return "var VERSION = 'sb-" + n + "';";
+  return "var VERSION = 'sb-v" + n + "';";
 });
 fs.writeFileSync(swPath, next, 'utf8');
 
