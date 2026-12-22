@@ -1,13 +1,11 @@
 /* Serag BoB — service worker: app shell offline, catalog network-first */
 
-var VERSION = 'sb-v5';
+var VERSION = 'sb-v6';
 var CACHE = 'serag-bob-' + VERSION;
 
 var SHELL = [
   './',
   './index.html',
-  './styles.css',
-  './app.js',
   './manifest.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
