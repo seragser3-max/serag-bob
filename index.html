@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Serag BoB</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="متجر Serag BoB — أجهزة كهربائية وأدوات منزلية وملابس حريمي ورجالي وأثاث. الطلب والاستفسار على واتساب.">
+<meta name="theme-color" content="#3b2266">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Serag BoB">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="offline" class="offline" hidden>مفيش نت دلوقتي — بيعرض آخر نسخة محفوظة.</div>
+
+<header class="top">
+  <div class="brand-row">
+    <img class="brand-mark" src="icons/icon-192.png" alt="" width="40" height="40">
+    <div class="brand-text">
+      <div class="brand-name">Serag BoB</div>
+      <div class="brand-tag">اختيارك يبدأ من هنا</div>
+    </div>
+    <button id="install" class="install" type="button" hidden>ثبّت التطبيق</button>
+  </div>
+
+  <div class="search">
+    <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.9 12.1l4.3 4.3-1.4 1.4-4.3-4.3A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+    <input id="q" type="search" inputmode="search" placeholder="دوّر على منتج…" aria-label="بحث في المتجر" autocomplete="off">
+    <button id="clear" class="clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+  </div>
+
+  <nav id="chips" class="chips" aria-label="الأقسام"></nav>
+</header>
+
+<main id="app">
+  <p id="meta" class="meta-line"></p>
+  <div id="grid" class="grid"></div>
+</main>
+
+<nav class="bar" aria-label="طلب">
+  <a id="barWa" class="bar-btn bar-btn--main" href="#">
+    <svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.6.7.7-2.5-.2-.4A8 8 0 0 1 12 4Zm-3.1 4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.3 1 2.5c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.6-.3-1.4-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.7-1.1-.6-.6-1-1.3-1.2-1.5-.1-.2 0-.3.1-.4l.4-.5c.1-.2.2-.3.2-.5.1-.2 0-.3 0-.4l-.6-1.4c-.1-.3-.3-.3-.4-.3h-.3Z"/></svg>
+    اطلب على واتساب
+  </a>
+  <a id="barCall" class="bar-btn bar-btn--ghost" href="tel:+201007730143">
+    <svg class="call-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.2 1l-2.2 2.3Z"/></svg>
+    اتصل
+  </a>
+</nav>
+
+<script src="app.js" defer></script>
+</body>
+</html>
