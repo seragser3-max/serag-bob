@@ -1,6 +1,6 @@
 /* Serag BoB — service worker: app shell offline, catalog network-first */
 
-var VERSION = 'sb-v3';
+var VERSION = 'sb-v4';
 var CACHE = 'serag-bob-' + VERSION;
 
 var SHELL = [

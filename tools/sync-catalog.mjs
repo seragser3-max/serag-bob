@@ -86,7 +86,7 @@ fs.writeFileSync(path.join(appRoot, 'catalog.json'), JSON.stringify(catalog, nul
 const swPath = path.join(appRoot, 'sw.js');
 const sw = fs.readFileSync(swPath, 'utf8');
 const next = sw.replace(/var VERSION = '([^']+)';/, (_m, v) => {
-  const n = parseInt(String(v).split('-')[1] || '0', 10) + 1;
+  const n = parseInt(String(v).replace(/\D/g, ''), 10) + 1;
   return "var VERSION = 'sb-" + n + "';";
 });
 fs.writeFileSync(swPath, next, 'utf8');
