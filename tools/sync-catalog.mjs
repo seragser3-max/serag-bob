@@ -29,6 +29,7 @@ const SECTIONS = [
   ['home', 'أدوات منزلية', ['thermosProducts', 'kitchenProducts']],
   ['women', 'ملابس حريمي', ['womenProducts']],
   ['men', 'ملابس رجالي', ['menProducts']],
+  ['kids', 'ملابس أطفال', ['kidsProducts']],
   ['furniture', 'أثاث منزلي', ['furnitureProducts']],
 ];
 

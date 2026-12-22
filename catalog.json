@@ -675,6 +675,30 @@
      "img": "images/k-clay-bram-abuali.jpg"
     },
     {
+     "id": "clay-bram-omali",
+     "name": "برام ام علي فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 12 سم وارتفاع 5.5 سم",
+     "img": "images/k-clay-bram-omali.jpg"
+    },
+    {
+     "id": "clay-bram-dalooa",
+     "name": "برام الدلوعه فخار",
+     "price": null,
+     "was": null,
+     "meta": "قطر 11.5 سم وارتفاع 5 سم",
+     "img": "images/k-clay-bram-dalooa.jpg"
+    },
+    {
+     "id": "clay-bram-small",
+     "name": "برام فخار صغير",
+     "price": null,
+     "was": null,
+     "meta": "قطر 9.5 سم وارتفاع 4.3 سم",
+     "img": "images/k-clay-bram-small.jpg"
+    },
+    {
      "id": "clay-tray-29",
      "name": "صينية فخار كبيرة 29 سم",
      "price": null,
@@ -775,6 +799,38 @@
      "was": null,
      "meta": "قطعتين — بنطلون ليوپارد",
      "img": "images/k-1000447381.jpg"
+    },
+    {
+     "id": "women-wide-w076",
+     "name": "بنطلون جينز استريت واید ليج",
+     "price": "900 جنيه",
+     "was": null,
+     "meta": "مقاس 26-32 — كود W076 — أزرق بخرز",
+     "img": "images/w-wide-w076.jpg"
+    },
+    {
+     "id": "women-wide-plain",
+     "name": "بنطلون جينز استريت واید ليج",
+     "price": "900 جنيه",
+     "was": null,
+     "meta": "مقاس 26-32 — 3 ألوان",
+     "img": "images/w-wide-plain.jpg"
+    },
+    {
+     "id": "women-wide-elastic-belt",
+     "name": "بنطلون جينز استريت واید ليج بكمر واستك",
+     "price": "900 جنيه",
+     "was": null,
+     "meta": "مقاس 26-32",
+     "img": "images/w-wide-elastic-belt.jpg"
+    },
+    {
+     "id": "women-wide-w012",
+     "name": "بنطلون جينز واید ليج استك بكمر مطاط",
+     "price": "900 جنيه",
+     "was": null,
+     "meta": "مقاس 26-32 — كود W012",
+     "img": "images/w-wide-w012.jpg"
     }
    ]
   },
@@ -782,6 +838,166 @@
    "id": "men",
    "name": "ملابس رجالي",
    "items": [
+    {
+     "id": "pants-nike-sport",
+     "name": "بنطلون رياضي نايك",
+     "price": "300 جنيه",
+     "was": "400",
+     "meta": null,
+     "img": "images/m-pants-nike-sport.jpg"
+    },
+    {
+     "id": "tracksuit-adidas-black",
+     "name": "طقم رياضي أديداس أسود بهودي",
+     "price": "1050 جنيه",
+     "was": "1200",
+     "meta": "جاكيت هودي وبنطلون",
+     "img": "images/m-tracksuit-adidas-black.jpg"
+    },
+    {
+     "id": "tracksuit-adidas-navy-stripes",
+     "name": "طقم رياضي أديداس كحلي بخطوط",
+     "price": "680 جنيه",
+     "was": "800",
+     "meta": null,
+     "img": "images/m-tracksuit-adidas-navy.jpg"
+    },
+    {
+     "id": "tracksuit-nike-black",
+     "name": "طقم رياضي نايك أسود بجاكيت",
+     "price": "720 جنيه",
+     "was": "800",
+     "meta": null,
+     "img": "images/m-tracksuit-nike-black.jpg"
+    },
+    {
+     "id": "sweatshirt-seragbob",
+     "name": "سويت شيرت Serag BoB مطرز",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "4 ألوان",
+     "img": "images/m-sweatshirt-seragbob.jpg"
+    },
+    {
+     "id": "hoodie-zip-brown",
+     "name": "هودي بسحاب",
+     "price": "800 جنيه",
+     "was": "1000",
+     "meta": "بني أو رمادي أو أسود",
+     "img": "images/m-hoodie-zip-brown.jpg"
+    },
+    {
+     "id": "hoodie-half-zip-3",
+     "name": "هودي رقبة عالية بسحاب",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": "بيج أو تركواز أو رمادي غامق",
+     "img": "images/m-hoodie-halfzip.jpg"
+    },
+    {
+     "id": "hoodie-zip-6",
+     "name": "هودي بسحاب 6 ألوان",
+     "price": "600 جنيه",
+     "was": "800",
+     "meta": null,
+     "img": "images/m-hoodie-zip-6colors.jpg"
+    },
+    {
+     "id": "hoodie-zip-print",
+     "name": "هودي زيب بطبع",
+     "price": "700 جنيه",
+     "was": "850",
+     "meta": "أبيض أو نبيتي أو تركواز أو أسود",
+     "img": "images/m-hoodie-zip-print.jpg"
+    },
+    {
+     "id": "tracksuit-nike-grey",
+     "name": "طقم رياضي نايك رمادي",
+     "price": "600 جنيه",
+     "was": "700",
+     "meta": "بنطلون أسود أو رمادي",
+     "img": "images/m-tracksuit-nike-grey.jpg"
+    },
+    {
+     "id": "tee-adidas-long",
+     "name": "تيشيرت أديداس رياضي كم طويل",
+     "price": "200 جنيه",
+     "was": "250",
+     "meta": "أسود أو رمادي",
+     "img": "images/m-tee-adidas-long.jpg"
+    },
+    {
+     "id": "tee-adidas-white",
+     "name": "تيشيرت أديداس رياضي",
+     "price": "200 جنيه",
+     "was": "250",
+     "meta": "أبيض أو أسود",
+     "img": "images/m-tee-adidas-white.jpg"
+    },
+    {
+     "id": "kesya-elkheer",
+     "name": "كسية رجالي ELKHEER مقلّم",
+     "price": "400 جنيه",
+     "was": "500",
+     "meta": "مقاسات M · L · XL · XXL — كود 3613302",
+     "img": "images/m-kesya-elkheer.jpg"
+    },
+    {
+     "id": "jeans-slab-800",
+     "name": "بنطلون جينز سلاب ليكا",
+     "price": "800 جنيه",
+     "was": null,
+     "meta": "مقاس 32/42 — كود M145",
+     "img": "images/m-jeans-slab.jpg"
+    },
+    {
+     "id": "jeans-grey-600",
+     "name": "بنطلون جينز ليكا رمادي",
+     "price": "600 جنيه",
+     "was": null,
+     "meta": "مقاس 32/42 — كود M086",
+     "img": "images/m-jeans-grey.jpg"
+    },
+    {
+     "id": "jeans-blue-500",
+     "name": "بنطلون جينز ليكا أزرق",
+     "price": "500 جنيه",
+     "was": null,
+     "meta": "مقاس 30/38 — كود M023",
+     "img": "images/m-jeans-blue.jpg"
+    },
+    {
+     "id": "jeans-darkblue-600",
+     "name": "بنطلون جينز ليكا أزرق غامق",
+     "price": "600 جنيه",
+     "was": null,
+     "meta": "مقاس 30/38",
+     "img": "images/m-jeans-darkblue.jpg"
+    },
+    {
+     "id": "jeans-boyfriend-600",
+     "name": "بوي فريند جينز ليكا",
+     "price": "600 جنيه",
+     "was": null,
+     "meta": "مقاس 42/32",
+     "img": "images/m-jeans-boyfriend.jpg"
+    },
+    {
+     "id": "jeans-alberto-black-650",
+     "name": "بنطلون جينز ليكا Alberto Misr أسود",
+     "price": "650 جنيه",
+     "was": null,
+     "meta": "مقاس 42/32",
+     "img": "images/m-jeans-alberto-black.jpg"
+    },
+    {
+     "id": "jeans-alberto-light-850",
+     "name": "بنطلون جينز ليكا Alberto Misr أزرق فاتح",
+     "price": "850 جنيه",
+     "was": null,
+     "meta": "مقاس 42/32",
+     "img": "images/m-jeans-alberto-light.jpg"
+    },
     {
      "id": "half-zip",
      "name": "سويت شيرت هاف زيب",
@@ -905,6 +1121,28 @@
    ]
   },
   {
+   "id": "kids",
+   "name": "ملابس أطفال",
+   "items": [
+    {
+     "id": "kids-jeans-g010",
+     "name": "بنطلون جينز واید ليج استك",
+     "price": "من 710 جنيه",
+     "was": null,
+     "meta": "كود G010 — مقاس 7-11 بـ710 جنيه · 12-16 بـ760 جنيه",
+     "img": "images/k-jeans-g010.jpg"
+    },
+    {
+     "id": "kids-tracksuit-adidas",
+     "name": "طقم رياضي أديداس كحلي بخطوط بيضاء",
+     "price": "600 جنيه",
+     "was": "700",
+     "meta": "مقاس 10-12-14-16 — كود 3614013",
+     "img": "images/k-tracksuit-adidas.jpg"
+    }
+   ]
+  },
+  {
    "id": "furniture",
    "name": "أثاث منزلي",
    "items": [
@@ -975,6 +1213,6 @@
    ]
   }
  ],
- "count": 118,
- "generatedAt": "2026-12-22T19:25:25.063Z"
+ "count": 147,
+ "generatedAt": "2026-12-22T19:36:36.621Z"
 }

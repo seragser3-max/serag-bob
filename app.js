@@ -44,7 +44,7 @@
     { id: 'home', name: 'أدوات منزلية', icon: 'pot', sections: ['home'] },
     { id: 'appliances', name: 'أجهزة كهربائية', icon: 'plug', sections: ['appliances'] },
     { id: 'furniture', name: 'أثاث ومفروشات', icon: 'sofa', sections: ['furniture'] },
-    { id: 'clothes', name: 'ملابس', icon: 'shirt', sections: ['women', 'men'] },
+    { id: 'clothes', name: 'ملابس', icon: 'shirt', sections: ['women', 'men', 'kids'] },
     { id: 'watches', name: 'ساعات وإكسسوارات', icon: 'watch', sections: [] },
     { id: 'perfumes', name: 'برفانات', icon: 'perfume', sections: [] },
     { id: 'phones', name: 'إكسسوارات تليفونات', icon: 'phone', sections: [] }
@@ -75,6 +75,7 @@
   var catalog = null;
   var products = [];
   var byId = {};
+  var catsList = CATS.slice();
 
   /* ---------------- helpers ---------------- */
 
@@ -139,12 +140,19 @@
 
   function build() {
     var catOf = {};
+    catsList = CATS.slice();
     CATS.forEach(function (c) {
       c.sections.forEach(function (s) { catOf[s] = c.id; });
     });
 
     products = [];
     catalog.sections.forEach(function (sec) {
+      // a section the app doesn't know yet still gets its own tile, so nothing hides
+      if (!catOf[sec.id]) {
+        var extra = { id: 'x-' + sec.id, name: sec.name, icon: 'pot', sections: [sec.id] };
+        catsList.push(extra);
+        catOf[sec.id] = extra.id;
+      }
       sec.items.forEach(function (it) {
         var p = {
           id: it.id,
@@ -231,7 +239,7 @@
   }
 
   function cats() {
-    return '<div class="cats">' + CATS.map(function (c) {
+    return '<div class="cats">' + catsList.map(function (c) {
       var n = inCat(c.id).length;
       return '<button class="cat' + (n ? '' : ' cat--soon') + '" type="button" data-cat="' + c.id + '">' +
         '<span class="cat-ico">' + ic(c.icon) + '</span>' +
@@ -265,7 +273,7 @@
 
     html += strip();
 
-    CATS.forEach(function (c) {
+    catsList.forEach(function (c) {
       var list = inCat(c.id);
       if (!list.length) return;
       html += '<div class="head"><h2>' + esc(c.name) + '</h2>' +
@@ -294,7 +302,7 @@
   }
 
   function viewCategory(id) {
-    var c = CATS.filter(function (x) { return x.id === id; })[0];
+    var c = catsList.filter(function (x) { return x.id === id; })[0];
     if (!c) return viewHome();
     var list = inCat(id);
     var head = '<div class="page-title"><button class="back" type="button" data-go="home">' + ic('back') + '</button>' +
@@ -308,12 +316,15 @@
     }
 
     if (id === 'clothes') {
-      var women = list.filter(function (p) { return p.sub.indexOf('حريمي') !== -1; });
-      var men = list.filter(function (p) { return p.sub.indexOf('رجالي') !== -1; });
-      var out = head;
-      if (women.length) out += '<div class="head"><h2>حريمي</h2></div>' + grid(women);
-      if (men.length) out += '<div class="head"><h2>رجالي</h2></div>' + grid(men);
-      return out;
+      var groups = [];
+      list.forEach(function (p) {
+        var g = groups.filter(function (x) { return x.name === p.sub; })[0];
+        if (!g) { g = { name: p.sub, items: [] }; groups.push(g); }
+        g.items.push(p);
+      });
+      return head + groups.map(function (g) {
+        return '<div class="head"><h2>' + esc(g.name.replace('ملابس ', '')) + '</h2></div>' + grid(g.items);
+      }).join('');
     }
 
     return head + grid(list);
